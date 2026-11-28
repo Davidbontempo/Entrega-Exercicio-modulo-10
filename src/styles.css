@@ -1,0 +1,303 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=DM+Serif+Display&display=swap');
+
+* { /* 1. RESET E CONFIGURAÇÕES GERAIS */
+    box-sizing: border-box;
+    font-family:  'DM Sans', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: white;
+}
+
+body {
+    background-image: url('verde.jpg');
+    background-size: cover; /* Ajusta a imagem ao tamanho da tela */
+    background-repeat: no-repeat; /* Evita repetição da imagem */
+    background-position: center; /* Centraliza a imagem */
+
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 2. ESTRUTURA DOS PAINÉIS */
+.painel {
+    background: linear-gradient(rgb(0, 34, 106), #00b591aa), url('estacionamento.png');
+    background-size: cover; /* Ajusta a imagem ao tamanho da tela */
+    background-repeat: no-repeat; /* Evita repetição da imagem */
+    background-position: center; /* Centraliza a imagem */
+
+    width: 400px;
+    height: 650px;
+    padding: 20px;
+
+    border-radius: 12px 0 0 12px;
+    border:1px solid #727971;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Distribui o conteúdo verticalmente de forma elegante */
+}
+
+main {
+    background: linear-gradient(rgba(240, 242, 245, 0.377), rgba(0, 128, 255, 0.482));
+    background-blend-mode: overlay;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px); /* Compatibilidade com Safari */
+
+    /* Bordas e sombras para dar profundidade */
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+    border-radius: 0 12px 12px 0;
+
+    width: 610px;
+    height: 650px;
+
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-left: none; /* Evita linha dupla na junção dos painéis */
+}
+
+/* TÍTULO */
+img { /* Logo da empresa */
+    width: 60px;
+    height: 60px;
+    filter: saturate(400%);
+    object-fit: contain;
+}
+
+/* 3. ELEMENTOS INTERNOS E TIPOGRAFIA */
+.logo { /* Campo de Título */
+    display: flex;
+    flex-direction: column; /* Alinha os itens verticalmente */
+    align-items: left;
+
+    font-size: 40px;
+    font-weight: bold;
+    color: white;
+    text-align: left;
+}
+
+/* Nova classe para embrulhar o Logo + EBAC na mesma linha */
+.logoTitle {
+    display: flex;
+    align-items: center; /* Alinha o ícone/logo verticalmente com o texto */
+    text-align: left;
+    gap: 10px; /* Espaço entre o ícone e o texto EBAC */
+}
+
+.logo strong { /* Título EBAC*/
+    color: #FF1D8E;
+    font-size: 50px;
+    line-height: 1; /* Evita espaços invisíveis extras */
+}
+
+.parking {
+    font-size: 35px;
+    color: white;
+    line-height: 1;
+}
+
+.expli { /* Textos explicativos */
+    text-align:left;
+    font-size: 16px;
+    color: white;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    line-height: 1.2;
+    margin-top: 50px;
+}
+
+.max {
+    font-size: 16px;
+    color: white;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    line-height: 1.2;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.calculoPlano {
+    font-size: 21px;
+    font-weight: bold;
+    text-align: center;
+    color:white;
+    padding: 10px;
+}
+
+.tempo { /* Texto do cronômetro*/
+    font-weight: bold;
+    color: white;
+    font-size: 24px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+h2 { /* Saldo, escolha dos planos*/
+    font-weight: bold;
+    color: white;
+    font-size: 24px;
+    padding: 5px;
+    text-align: center;
+}
+
+.titulo-saldo {
+    font-size: 23px; /* Tamanho ajustável do texto descritivo */
+    line-height: 1.1; /* Remove espaços invisíveis do topo/base da fonte */
+}
+
+/* -------------------------------- */
+/* BOTÕES DOS PLANOS */
+h3 { /* Valor plano */
+    font-size: 30px;
+    padding: 9px;
+    font-weight: bold;
+    color: #FF1D8E;;
+}
+
+h4 { /* Descrição dos planos */
+    font-size: 17px;
+    color: rgb(27, 27, 27)
+}
+/* -------------------------------- */
+
+/* 4. COMPONENTES DO SISTEMA */
+.saldo { /* Mostrador do Saldo */
+    font-size: 32px;
+    margin: 4px 0 0 0;
+    margin-bottom: 20px;
+    line-height: 1; /* Zera rebarbas da caixa do número */
+
+    background-color: #ffffff4f;
+    color:rgb(41, 41, 41);
+    border-radius: 8px;
+    width: 83%;
+}
+
+.display-tempo {
+    font-size: 50px;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    margin-bottom: 150px;
+}
+
+.planos { /* Opções de planos */
+    display: inline-flex;
+    gap:25px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+.campo-pagamento, .adicionarSaldo { /* Campo do imput e botão adicionar*/
+    display: flex;
+    justify-content: center; /* Centraliza o conjunto na tela */
+    align-items: center;     /* Alinha os dois verticalmente no meio */
+    width: 100%;             /* Ocupa a largura total do painel */
+    margin-bottom: 20px;
+}
+
+.adicionarSaldo { /* Campo para digitar o valor do saldo a ser adicionado*/
+    display: inline-flex;
+    align-items: center;
+
+    text-align: left;
+    font-size: 18px;
+    color:white
+}
+
+/* 5. ENTRADAS */
+#calcularPlano { /* Campo para digitar o valor a ser pago*/
+    font-size: 18px;
+    border-radius: 50px;
+    text-align: center;
+    color: rgb(33, 33, 33);
+
+    height: 40px;
+    width: 300px;
+    margin-right: 10px;
+
+    border: 1px solid #ffffff ;
+    background-color: white;
+}
+
+#inserirSaldo { /* Campo para digitar o valor a ser pago*/
+    font-size: 18px;
+    border-radius: 50px;
+    text-align: center;
+    color: rgb(33, 33, 33);
+
+    height: 40px;
+    width: 300px;
+    margin-right: 10px;
+
+    border: 1px solid #ffffff ;
+    background-color: white;
+}
+
+#credito, #troco {
+    font-size: 20px;
+    font-weight: bold;
+    text-align: left;
+    padding: 5px;
+    padding-left: 15px;
+    margin:3px;
+    width: 80%;
+    border: 3px solid white;
+    border-radius: 8px;
+}
+
+/* 5. BOTÕES E INTERAÇÕES */
+button { /* Botões dos planos*/
+    border-radius: 8px;
+    border: none;
+    background-color: white;
+    width: 150px;
+    height: 130px;
+}
+
+.planos button:hover {
+    background-image: linear-gradient(45deg, rgb(108, 176, 252), rgb(116, 249, 143));
+    border-color: #00b591;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+button:active {
+    background-image: linear-gradient(45deg, rgb(255, 255, 255), rgb(0, 247, 255));
+    color:rgb(36, 36, 36)
+}
+
+.adicionar { /* Botões adicionar*/
+    font-weight: bold;
+    font-size: 16px;
+    text-transform: uppercase;
+    width: 180px;
+    height: 40px;
+    text-align: center;
+
+    border-radius: 50px;
+    color:#FF1D8E;
+
+    background-image: linear-gradient(45deg, rgba(0, 200, 255, 0.8), rgba(0, 255, 8, 0.276));
+    box-shadow: 4px 4px 5px rgba(0, 112, 210, 0.2);
+    border: none;
+    outline: none;
+    transition: background 0.3s;
+    cursor: pointer;
+}
+
+/* Hover exclusivo e limpo para o botão Adicionar */
+.adicionar:hover {
+    background: linear-gradient(45deg, #0072ff, #00c6ff);
+    box-shadow: 0 6px 20px rgba(0, 114, 255, 0.6);
+    transform: scale(1.03);
+}
+
+.adicionar:active {
+    transform: scale(0.98);
+}
+

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>- Parquímetro -</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+<!-- Painel Esquerdo (Mostrador do tempo) -->
+<div class="painel">
+
+    <div class = "logo">
+        <!-- Título com imagem integrada-->
+        <div class="logoTitle">
+            <img src="https://www.freeiconspng.com/uploads/parking-icon-png-19.png"/>
+            <strong> EBAC:</strong>
+        </div>
+        <p class="parking">Parking</p>
+    </div>
+
+    <!-- Texto explicativo colado no Parking -->
+    <p class="expli">Escolha o plano desejado e insira o valor a ser pago para adicionar tempo de estacionamento.<br>
+        O nosso sistema calcula automaticamente o tempo liberado e o troco disponível.<br>
+        <br>
+        ATENÇÃO! O tempo máximo de permanência na vaga é de 120 minutos (duas horas).
+        <br><br>
+        EBAC Parking
+        <br>
+        O estacionamento mais inteligente e seguro do país!</p>
+
+    <div class="texto">
+        <h2 class="tempo">Tempo<br>disponível:</h2>
+        <!-- Mostrador do Cronômetro -->
+        <h2 class="display-tempo">00:00:00</h2>
+    </div>
+</div>
+
+<!-- Painel Direito (Controles e Planos) -->
+<main>
+    <!-- Visualização do saldo -->
+    <h2 class="titulo-saldo">Saldo disponível:</h2>
+    <h2 id="saldo-atual" class="saldo">R$ 0,00</h2>
+
+    <!-- Campo para Adicionar Saldo -->
+
+    <div class="Saldo">
+        <input id="inserirSaldo" type="number" placeholder="Adicionar Saldo (R$ 0,00)" min="0" step="0.01">
+        <button id="btnAdicionarSaldo" class="adicionar">Adicionar</button>
+        <br><br>
+    </div>
+
+    <!-- Campo dos planos -->
+    <h2>Escolha o plano desejado:</h2>
+
+    <!-- Botões com os planos de crédito -->
+    <div id="planos" class="planos">
+        <button type="button" data-valor = "1.00">
+            <h4 class="plan">Básico</h4>
+            <h3>R$ 1,00</h3>
+            <h4>30 minutos</h4>
+        </button>
+        <button type="button" data-valor = "1.75">
+            <h4 class="plan">Médio</h4>
+            <h3>R$ 1,75</h3>
+            <h4>60 minutos</h4>
+        </button>
+        <button type="button" data-valor="3.00">
+            <h4 class="plan">Completo</h4>
+            <h3>R$ 3,00</h3>
+            <h4>120 minutos</h4>
+        </button>
+    </div>
+
+    <!-- Aviso de tempo máximo -->
+    <p class="max"><strong>ATENÇÃO!</strong><br>
+        Tempo máximo de permanência na vaga: 120 minutos (02 horas).</p>
+
+    <!-- Cálculo do plano escolhido (input) S-->
+    <h2 class="calculoPlano">Escolha o plano desejado e clique em calcular:</h2>
+    <div id="pagamento" class="campo-pagamento">
+        <p><input type="number" id="calcularPlano" placeholder="Valor desejado (reais)." min="0" step="0.01"></p>
+        <p><button id="btnCalcularPlano" class="adicionar">Calcular</button></p>
+    </div>
+
+    <p id="credito">Total pago: R$ 0,00</p>
+    <p id="troco">Troco: R$ 0,00</p>
+
+</main>
+
+<script type="module" src="./js/app.js"></script>
+
+</body>
+</html>
